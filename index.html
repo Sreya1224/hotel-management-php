@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sera Hotel</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            background-image: url('hotel3.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            color: rgb(6, 6, 6);
+        }
+        h1 {
+            font-size: 4em;
+            margin-bottom: 30px;
+            color: #3b2f2f;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        .menu {
+    background-color: rgba(255, 255, 255, 0.2); 
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4e342e; 
+    background-color: rgba(255, 248, 245, 0.7); 
+    padding: 12px 30px;
+    margin: 10px;
+    border-radius: 8px;
+    font-size: 1.3em;
+    width: 100%;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(78, 52, 46, 0.3);
+}
+
+.menu a:hover {
+    background-color: rgba(78, 52, 46, 0.9);
+    color: white;
+    transform: scale(1.03);
+}
+
+    </style>
+</head>
+<body>
+    <h1>Sera Hotel</h1>
+    <div class="menu">
+        <a href="new_booking.php">New Booking</a>
+        <a href="customer_info.php">Records</a>
+        <a href="room_service.php">Room Service</a>
+        <a href="exit.php">Exit</a>
+    </div>
+</body>
+</html>
